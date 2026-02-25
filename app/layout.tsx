@@ -5,7 +5,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-    title: "Sony WH-1000XM6 | Silence, Perfected",
+    title: "Sony WH-1000XM6 || Silence, Perfected",
     description: "Experience the next generation of noise cancelling.",
 };
 
