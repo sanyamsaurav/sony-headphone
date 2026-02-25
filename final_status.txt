@@ -1,0 +1,28 @@
+﻿interactive rebase in progress; onto 21e0c8d
+Last commands done (2 commands done):
+   pick c831721 # Initial_commit
+   pick 1374f83 # Add_README_and_updates
+No commands remaining.
+You are currently rebasing branch 'main' on '21e0c8d'.
+  (fix conflicts and then run "git rebase --continue")
+  (use "git rebase --skip" to skip this patch)
+  (use "git rebase --abort" to check out the original branch)
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   log_check.txt
+	new file:   log_check_utf8.txt
+	new file:   status_check_2.txt
+	new file:   status_check_utf8.txt
+
+Unmerged paths:
+  (use "git restore --staged <file>..." to unstage)
+  (use "git add <file>..." to mark resolution)
+	both added:      README.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	final_status.txt
+	push_debug.txt
+	push_debug_status.txt
+
